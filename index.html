@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>مذاكرة — الرئيسية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" data-page="home" data-theme="light" data-lang="ar" data-fs="2">
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.5 5.3 8.4 4.8 5.5 5v12.5c2.9-.2 5 .3 6.5 1.5 1.5-1.2 3.6-1.7 6.5-1.5V5c-2.9-.2-5 .3-6.5 1.5Z"/><path d="M12 6.5V19"/></svg>
+      </span>
+      <span class="brand__word">مذاكرة</span>
+    </a>
+    <div class="topbar__actions">
+      <nav class="topnav" aria-label="التنقل">
+        <a href="index.html" class="is-active">الرئيسية</a>
+        <a href="#subjects">المواد</a>
+        <a href="read.html">القراءة</a>
+      </nav>
+      <button class="icon-btn" data-action="theme" aria-label="الوضع الليلي" title="الوضع الليلي">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8.2 8.2 0 1 0 20 14.5Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="hero">
+      <p class="eyebrow">لوحة المذاكرة</p>
+      <h1 class="display">ارجع لآخر صفحة وقفت عندها.</h1>
+      <p class="lede">سبع مواد، والنص الإنجليزي زي ما هو في الكتاب. رقم الصفحة المطبوعة ظاهر مع كل مقطع.</p>
+    </section>
+
+    <a class="continue" href="read.html">
+      <div class="continue__top">
+        <span class="chip chip--onnavy">آخر جلسة · امبارح 9:40 م</span>
+        <span class="continue__pct">12%</span>
+      </div>
+      <h2 class="continue__title">الدراما</h2>
+      <p class="continue__meta">Unit 2 · The Rise and Growth of English Drama</p>
+      <p class="continue__page">ص 58 · Miracle Plays</p>
+      <span class="bar" aria-hidden="true"><i style="inline-size:12%"></i></span>
+      <span class="btn btn--cream">متابعة القراءة</span>
+    </a>
+
+    <section class="block" id="subjects">
+      <div class="block__head">
+        <h2>المواد</h2>
+        <p>7 مواد</p>
+      </div>
+
+      <ul class="grid">
+        <li>
+          <a class="subject is-ready" href="read.html">
+            <span class="subject__head">
+              <span class="subject__ar">الدراما</span>
+              <span class="subject__en">Drama</span>
+            </span>
+            <span class="subject__meta">ص 58 · 12%</span>
+            <span class="bar" aria-hidden="true"><i style="inline-size:12%"></i></span>
+          </a>
+        </li>
+        <li>
+          <a class="subject is-soon" href="#subjects" aria-disabled="true">
+            <span class="subject__head">
+              <span class="subject__ar">النقد</span>
+              <span class="subject__en">Criticism</span>
+            </span>
+            <span class="chip chip--soon">قريبًا</span>
+          </a>
+        </li>
+        <li>
+          <a class="subject is-soon" href="#subjects" aria-disabled="true">
+            <span class="subject__head">
+              <span class="subject__ar">الترجمة</span>
+              <span class="subject__en">Translation</span>
+            </span>
+            <span class="chip chip--soon">قريبًا</span>
+          </a>
+        </li>
+        <li>
+          <a class="subject is-soon" href="#subjects" aria-disabled="true">
+            <span class="subject__head">
+              <span class="subject__ar">الصوتيات</span>
+              <span class="subject__en">Phonetics</span>
+            </span>
+            <span class="chip chip--soon">قريبًا</span>
+          </a>
+        </li>
+        <li>
+          <a class="subject is-soon" href="#subjects" aria-disabled="true">
+            <span class="subject__head">
+              <span class="subject__ar">الاستماع والتحدث</span>
+              <span class="subject__en">Listening &amp; Speaking</span>
+            </span>
+            <span class="chip chip--soon">قريبًا</span>
+          </a>
+        </li>
+        <li>
+          <a class="subject is-soon" href="#subjects" aria-disabled="true">
+            <span class="subject__head">
+              <span class="subject__ar">الكتابة والقواعد</span>
+              <span class="subject__en">Writing &amp; Grammar</span>
+            </span>
+            <span class="chip chip--soon">قريبًا</span>
+          </a>
+        </li>
+        <li>
+          <a class="subject is-soon" href="#subjects" aria-disabled="true">
+            <span class="subject__head">
+              <span class="subject__ar">القراءة والاستماع</span>
+              <span class="subject__en">Reading &amp; Listening</span>
+            </span>
+            <span class="chip chip--soon">قريبًا</span>
+          </a>
+        </li>
+      </ul>
+
+      <p class="note">المواد اللي عليها «قريبًا» لسه بتتجهز من كتبها. مفيش محتوى مخترع في أي مادة.</p>
+    </section>
+
+  </main>
+
+  <nav class="tabbar" aria-label="الشريط السفلي">
+    <a href="index.html" class="is-active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V19a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1Z"/></svg>
+      <span>الرئيسية</span>
+    </a>
+    <a href="#subjects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+      <span>المواد</span>
+    </a>
+    <a href="read.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5h9M5 12h14M5 15.5h11"/><path d="M18.5 5.5 20 7l-1.5 1.5"/></svg>
+      <span>المراجعة</span>
+    </a>
+    <a href="#subjects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4Z"/></svg>
+      <span>المحفوظات</span>
+    </a>
+    <a href="#subjects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      <span>المزيد</span>
+    </a>
+  </nav>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
